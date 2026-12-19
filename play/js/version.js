@@ -1,0 +1,1 @@
+window.BUILD = {"v":"2026.1219.171821","ota":"https://gordoli.github.io/makicat-updates","api":"https://friends-production-3e018a5c.up.railway.app","web":"https://gordoli.github.io/makicat-updates/play/"};
